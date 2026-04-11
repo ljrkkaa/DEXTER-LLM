@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/usr/bin/python3
 import rospy, json, copy, pprint
 from task_gen_client import TaskGenClient
 from task_gen_llm.srv import TaskGenSrv, TaskGenSrvResponse, TaskGenSrvRequest
@@ -70,4 +70,4 @@ class TaskGenManager:
 if __name__ == "__main__":
     rospy.init_node("task_gen_manager")
     TaskGenManager()
-    rospy.spin()
+    rospy.spin()  # 别退出，一直等别人来调用服务

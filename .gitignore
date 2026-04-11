@@ -52,3 +52,7 @@ CATKIN_IGNORE
 
 src/CMakeLists.txt
 .catkin_workspace
+
+# Ignore oversized assets
+src/test/files/Factory.dae
+src/test/files/Ice.dae
