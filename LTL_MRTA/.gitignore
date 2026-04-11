@@ -1,0 +1,8 @@
+data/
+.idea/
+ltl2ba
+__pycache__/
+backlog/
+src/__pycache__/
+mrta.egg-info/
+.DS_Store

@@ -1,0 +1,4 @@
+<launch>
+	<node name="task_alloc_milp" pkg="task_alloc_milp" type="task_alloc_ros.py" output="screen" />
+	<node name="task_alloc_milp_test" pkg="task_alloc_milp" type="test_node.py" output="screen" />
+</launch>
