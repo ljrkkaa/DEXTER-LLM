@@ -1,5 +1,9 @@
 class Task(object):
-    def __init__(self, case=None, n_robot=None):
+    def __init__(self, case=None, n_robot=None, formula=None):
+        if formula is not None:
+            self.formula = formula
+            return
+
         # self.formula = '<> l1_1_1_0 && <> l3_1_1_0' #  && <> l4_4_2_0 && <> l5_2_4_0 && <> l6_3_3_0 && <> l7_4_4_0'
                        # '&& <> l8_4_3_0 && <> l9_5_3_0 && <> l10_1_2_0'
         # self.ap = [[['l1', 1, 1]], [['l2', 1, 2]]]

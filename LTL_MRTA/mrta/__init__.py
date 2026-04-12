@@ -1,11 +1,12 @@
-from . import workspace_case1
-from . import task
-from . import buchi_parse
-from . import poset
-from . import weighted_ts
-from . import weighted_ts_suffix
-from . import milp
-from . import milp_suf
-from . import vis
-from . import GMAPP
-from . import vis
+"""Top-level package for the LTL_MRTA project.
+
+Keep package import lightweight so utility modules can be tested without
+requiring optional planner dependencies such as gurobipy.
+"""
+
+__all__ = [
+    "workspace_case1",
+    "workspace_case3",
+    "workspace_supermarket",
+    "task",
+]
