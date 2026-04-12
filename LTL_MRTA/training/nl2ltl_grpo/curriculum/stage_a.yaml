@@ -1,0 +1,7 @@
+stage: syntax_only
+reward_weights:
+  format_reward: 1.0
+  syntax_reward: 2.0
+  ap_reward: 1.0
+  planner_reward: 0.0
+  quality_reward: 0.0

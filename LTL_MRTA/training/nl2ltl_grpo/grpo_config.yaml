@@ -1,0 +1,27 @@
+model:
+  base_model: /data/ljr/llm_experiments/LLaMA-Factory/saves/qwen_datasetV3_sft/Qwen3-1.7B_sftV3_lr7e-5_warmup50
+  lora_rank: 64
+  use_lora: true
+
+data:
+  train_file: training/nl2ltl_grpo/data/train.jsonl
+  eval_file: training/nl2ltl_grpo/data/eval.jsonl
+
+generation:
+  num_generations: 4
+  max_new_tokens: 256
+  temperature: 0.8
+  top_p: 0.9
+
+reward:
+  use_planner_reward: true
+  workspace_name: case1
+  robot_count: 8
+  timeout_seconds: 120
+
+trainer:
+  algorithm: grpo
+  learning_rate: 1.0e-5
+  batch_size: 4
+  gradient_accumulation_steps: 4
+  num_train_epochs: 1

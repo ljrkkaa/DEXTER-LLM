@@ -1,0 +1,7 @@
+stage: planner_feasibility
+reward_weights:
+  format_reward: 1.0
+  syntax_reward: 1.5
+  ap_reward: 1.0
+  planner_reward: 4.0
+  quality_reward: 0.0
